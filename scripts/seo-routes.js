@@ -53,7 +53,7 @@ export const ROUTES = [
     key: "candidates",
     path: "/candidates",
     nav: "Candidates",
-    title: "Candidates — Senior Construction & Real Estate Roles | Paterson",
+    title: "Candidates — Senior Construction & Real Estate Roles",
     description:
       "Many senior construction and real estate roles never reach the market. Send Paterson your details and we'll reach out when the right one appears.",
     h1: "The best roles rarely make it to the market.",
@@ -63,7 +63,7 @@ export const ROUTES = [
     key: "clients",
     path: "/clients",
     nav: "Clients",
-    title: "Clients — Construction & Real Estate Executive Search | Paterson",
+    title: "Clients — Construction & Real Estate Executive Search",
     description:
       "Pre-screened candidates who already know the industry. Paterson fills senior construction and real estate positions in days, not weeks.",
     h1: "Positions filled in days, not weeks.",
@@ -83,7 +83,7 @@ export const ROUTES = [
     key: "contact",
     path: "/contact",
     nav: "Contact",
-    title: "Contact Paterson — Construction & Real Estate Executive Search",
+    title: "Contact Paterson — Construction & Real Estate Search",
     description:
       "Tell us what you need and we'll come back to you. Contact Paterson, an executive search firm for construction and real estate.",
     h1: "Let's talk.",

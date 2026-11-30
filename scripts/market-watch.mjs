@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { shell, cta, esc, SITE } from "./page-shell.mjs";
+import { publishImages } from "./images.mjs";
 import { ENTRIES } from "../content/market-watch.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -94,7 +95,7 @@ export function buildMarketWatch(outDir, entries = ENTRIES, opts = {}) {
 
   // ---------------- list page
   const card = (e, h = "h3") =>
-    `<a class="card${coverOf(e) ? " has-img" : ""}" href="/market-watch/${e.slug}" data-market="${esc(e.market)}" data-type="${esc(e.type)}">${coverOf(e) ? `<img src="/market-watch/images/${esc(coverOf(e))}" alt="" width="120" height="120" loading="lazy">` : ""}<div class="cbody"><div class="tags"><span>${esc(pretty(e.date))}</span><span>${esc(e.market)}</span><span>${esc(e.type)}</span></div><${h}>${esc(e.title)}</${h}><p>${esc(e.summary)}</p></div></a>`;
+    `<a class="card${coverOf(e) ? " has-img" : ""}" href="/market-watch/${e.slug}" data-market="${esc(e.market)}" data-type="${esc(e.type)}">${coverOf(e) ? `<img src="/market-watch/images/thumbs/${esc(coverOf(e))}" alt="" width="120" height="120" loading="lazy">` : ""}<div class="cbody"><div class="tags"><span>${esc(pretty(e.date))}</span><span>${esc(e.market)}</span><span>${esc(e.type)}</span></div><${h}>${esc(e.title)}</${h}><p>${esc(e.summary)}</p></div></a>`;
   const listBody = `
 <p>Market Watch follows notable construction and real estate projects across the US. Each update covers what is being built and what it means for hiring: which roles, which firms and what comes next.</p>
 <div class="cards">
@@ -168,7 +169,8 @@ ${cta}
       path: `/market-watch/${e.slug}`,
       backLink: { href: "/market-watch", label: "All Market Watch" },
       ogImage: imgUrl,
-      title: e.title.length + 11 <= 60 ? `${e.title} | Paterson` : e.title,
+      // seoTitle (optional) is the shorter browser/search title for entries whose headline runs past 60 characters.
+      title: e.seoTitle || (e.title.length + 11 <= 60 ? `${e.title} | Paterson` : e.title),
       description: trim(e.summary),
       eyebrow: `Market Watch · ${e.market}`,
       h1: (() => { const m = e.title.match(/^([^:]+:)\s+(.+)$/); return `${esc(m[1])}<br>${esc(m[2])}<span class="dot">.</span>`; })(),
@@ -197,5 +199,7 @@ ${cta}
 // Normal build: write into public/ (does nothing while content/market-watch.js is empty).
 if (!process.env.MARKET_WATCH_NO_AUTORUN) {
   const res = buildMarketWatch(path.join(here, "..", "public"));
+  // Replace the plain copies with web-sized images and add the list-card thumbnails.
+  if (res.count && fs.existsSync(IMG_DIR)) await publishImages(IMG_DIR, path.join(here, "..", "public", "market-watch", "images"));
   if (res.count) console.log(`Market Watch: ${res.count} update(s) published`);
 }

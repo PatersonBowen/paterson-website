@@ -1217,6 +1217,7 @@ export const ENTRIES = [
   /* ---------------------------------------------------------- 2026-08-25 */
   {
     slug: "paterson-perspective-we-build-the-teams-that-build-your-skyline",
+    seoTitle: "We Build the Teams That Build Your Skyline | Paterson",
     title: "Paterson Perspective: We Build the Teams That Build Your Skyline",
     date: "2026-08-25",
     market: "US-wide",
