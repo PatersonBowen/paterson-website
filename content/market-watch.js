@@ -32,6 +32,59 @@
 // never imply Paterson worked on a project unless that is true.
 
 export const ENTRIES = [
+  /* ---------------------------------------------------------- 2026-12-01 */
+  {
+    slug: "behind-the-build-242-east-71st-street",
+    title: "Behind the Build: 242 East 71st Street, Upper East Side",
+    date: "2026-12-01",
+    market: "New York",
+    type: "Behind The Build",
+    image: "behind-the-build-242-east-71st-street.jpg",
+    imageAlt: "Behind the Build graphic: 242 East 71st, Upper East Side. $145M, Avdoo's construction loan for a 22-storey condo tower. 50 residences, 2 to 4 bedrooms, with completion anticipated in 2028, beside a white line sketch of the tower",
+    imageCredit: "Sketch: Robert A.M. Stern Architects / Avdoo.",
+    linkedinUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7533561462364016640",
+    summary:
+      "Avdoo has secured a $145 million construction loan from Valley National Bank for 242 East 71st Street, a 22-storey tower of 50 condominiums on the Upper East Side.",
+    facts: [
+      ["Development", "242 East 71st Street"],
+      ["Construction Financing", "$145 Million"],
+      ["Location", "Second Avenue and East 71st Street, Lenox Hill, Upper East Side"],
+    ],
+    intro: [
+      // The $145 million loan from Valley National Bank (The Real Deal, 9 Nov 2026; Multi-Housing News) and that it is the developer's first Upper East Side project are reported.
+      // These and the build facts below were checked through search results; The Real Deal, Multi-Housing News and New York YIMBY pages could not be opened directly.
+      "In November, Avdoo & Partners Development secured a $145 million construction loan from Valley National Bank for 242 East 71st Street, marking the developer's first project on the Upper East Side.",
+      // Reported: 22 storeys, 50 condominiums, ground-floor retail, enclosed parking, Robert A.M. Stern Architects, a limestone facade, Juliet balconies and setbacks with terraces.
+      // CONFIRM: arched and bay windows are from the post. One CityRealty article and an earlier New York YIMBY piece name JFA Architects & Engineers.
+      "Designed by Robert A.M. Stern Architects, the 22-storey tower will deliver 50 luxury condominiums above ground-floor retail and enclosed parking. The design draws on the firm's signature classical aesthetic, with a limestone façade, arched windows, bay windows, Juliet balconies and a series of upper-level setbacks creating private terraces.",
+      // Reported: the $52 million site price, demolition complete by October 2025, ground broken April 2026, excavation and piling by June 2026, sales in 2027 and completion in 2028 (summer, per New York YIMBY).
+      // CONFIRM: that the site was acquired in 2025, and Compass Development Marketing Group as sales firm, are from the post; no source found names the sales firm.
+      "Avdoo acquired the site for $52 million in 2025, completing demolition in October of that year. Ground was broken in April 2026, with excavation and piling progressing by June. Sales are expected to launch in 2027 through Compass Development Marketing Group, with completion anticipated in 2028.",
+      // CONFIRM: 171 new development condominiums on the Upper East Side at the end of October, average asking prices close to $3,300 per sq ft and a rise of more than 40% are from the post; no source was found.
+      "The project enters a tight Upper East Side new development market. At the end of October, the neighbourhood had 171 new development condominiums on the market, with average asking prices close to $3,300 per sq ft, up more than 40% on a year earlier.",
+      "Located steps from the 72nd Street Q station, the development occupies a tight corner site where construction logistics, excavation and façade detailing will all demand careful coordination.",
+    ],
+    team: [
+      ["Developer", "Avdoo"],
+      ["Architect", "RAMSA | Robert A.M. Stern Architects"],
+      // CONFIRM: Alyssa Kapito Interiors and Compass Development Marketing Group are from the post; no source found names either.
+      ["Interior Design", "Alyssa Kapito Interiors"],
+      ["Lender", "Valley Bank"],
+      ["Sales & Marketing", "Compass Development Marketing Group"],
+    ],
+    hiringHeading: "For Those Who Build",
+    hiringView: [
+      "Projects of this calibre rely on experienced project managers, superintendents and construction professionals who understand the demands of delivering high-end residential buildings in New York.",
+      "If that is the work you do, we'd like to hear from you.",
+    ],
+    sources: [
+      { name: "The Real Deal: Avdoo nabs $145M construction loan for Upper East Side development (November 2026)", url: "https://therealdeal.com/new-york/2026/11/09/avdoo-nabs-145m-loan-for-upper-east-side-condo/" },
+      { name: "Multi-Housing News: Avdoo Lands $145M for Upper East Side Condo Project", url: "https://www.multihousingnews.com/avdoo-lands-145m-for-upper-east-side-condo-project/" },
+      { name: "New York YIMBY: RAMSA's 242 East 71st Street Breaks Ground (April 2026)", url: "https://newyorkyimby.com/2026/04/ramsas-242-east-71st-street-breaks-ground-on-manhattans-upper-east-side.html" },
+      { name: "New York YIMBY: Excavation Progresses for RAMSA's 242 East 71st Street (June 2026)", url: "https://newyorkyimby.com/2026/06/excavation-progresses-for-ramsas-242-east-71st-street-on-manhattans-upper-east-side.html" },
+    ],
+  },
+
   /* ---------------------------------------------------------- 2026-11-24 */
   {
     slug: "behind-the-build-101-franklin-tribeca",
