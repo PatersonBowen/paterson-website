@@ -206,7 +206,7 @@
     },
     {
       "slug": "senior-estimator-commercial-interiors-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Estimator",
         "location": "New York, NY",
@@ -232,11 +232,13 @@
           "Strong subcontractor relationships and knowledge of NYC construction costs",
           "Strong drawing and specification interpretation skills"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-luxury-residential-manhattan",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "Manhattan, NY",
@@ -264,11 +266,13 @@
         ],
         "salaryMin": 140000,
         "salaryMax": 165000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "estimator-construction-management-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Estimator",
         "location": "New York, NY",
@@ -294,11 +298,13 @@
           "Ability to read architectural, structural and MEP drawings",
           "A degree in Construction Management, Engineering or a related field is preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-luxury-residential-hospitality-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "New York, NY",
@@ -324,11 +330,13 @@
           "Strong subcontractor management and drawing interpretation skills",
           "Finish and millwork experience preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "senior-project-manager-luxury-residential-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Project Manager",
         "location": "New York, NY",
@@ -356,11 +364,13 @@
         ],
         "salaryMin": 170000,
         "salaryMax": 180000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "door-hardware-detailer-architectural-millwork-hudson-valley",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Door, Frame & Hardware Detailer",
         "location": "Hudson Valley, NY",
@@ -386,11 +396,13 @@
           "Ability to manage multiple projects and deadlines",
           "NYC commercial construction experience is a plus"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-residential-renovation-manhattan",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "Manhattan, NY",
@@ -416,11 +428,13 @@
           "OSHA 30",
           "Strong Procore, Bluebeam, Microsoft Project and Microsoft Office skills"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-ground-up-mixed-use-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "New York, NY",
@@ -448,11 +462,13 @@
         ],
         "salaryMin": 160000,
         "salaryMax": 190000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-residential-manhattan",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "Manhattan, NY",
@@ -477,11 +493,13 @@
           "Strong budgeting, scheduling and cost-control experience",
           "Experience with high-end finishes, millwork and bespoke interiors"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "mep-superintendent-commercial-interiors-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "MEP Superintendent",
         "location": "New York, NY",
@@ -507,11 +525,13 @@
           "Strong knowledge of NYC codes and construction practices",
           "Experience working in occupied or active buildings preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-residential-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -539,11 +559,13 @@
         ],
         "salaryMin": 140000,
         "salaryMax": 160000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-construction-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -569,11 +591,13 @@
           "Structural renovation, MEP upgrade or full-building renovation experience beneficial",
           "Strong subcontractor and consultant management, with a strong grasp of NYC construction processes"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-project-manager-luxury-residential-hospitality-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Project Manager",
         "location": "New York, NY",
@@ -601,11 +625,13 @@
         ],
         "salaryMin": 90000,
         "salaryMax": 110000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-luxury-residential-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "New York, NY",
@@ -631,7 +657,9 @@
           "Strong subcontractor coordination, communication and client-facing skills",
           "OSHA 30 preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-project-manager-commercial-office-interiors-nyc",
@@ -667,7 +695,7 @@
     },
     {
       "slug": "assistant-project-manager-luxury-residential-manhattan",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Project Manager",
         "location": "Manhattan, NY",
@@ -693,11 +721,13 @@
           "OSHA 30 preferred",
           "Experience with Procore, Bluebeam, Microsoft Project and Excel"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-residential-gut-renovation-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -723,11 +753,13 @@
           "Strong subcontractor and vendor management experience",
           "Excellent organization, communication and client management skills"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
-      "slug": "superintendent-luxury-residential-manhattan-2",
-      "live": false,
+      "slug": "superintendent-high-end-residential-manhattan",
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "Manhattan, NY",
@@ -752,11 +784,13 @@
           "Strong subcontractor coordination, scheduling and quality-control skills",
           "Experience working with architects, designers and private clients"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
-      "slug": "senior-project-manager-luxury-residential-nyc-2",
-      "live": false,
+      "slug": "senior-project-manager-luxury-renovations-nyc",
+      "live": true,
       "copy": {
         "title": "Senior Project Manager",
         "location": "New York, NY",
@@ -784,11 +818,13 @@
         ],
         "salaryMin": 180000,
         "salaryMax": 210000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "senior-project-manager-high-end-residential-renovation-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Project Manager",
         "location": "New York, NY",
@@ -814,11 +850,13 @@
           "Strong financial, commercial and client-facing skills",
           "A degree in Construction Management, Engineering, architecture or a related field is preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "senior-superintendent-luxury-residential-hospitality-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Superintendent",
         "location": "New York, NY",
@@ -844,11 +882,13 @@
           "Proven ability to lead multiple trades and field teams",
           "Strong understanding of sequencing, logistics and MEP coordination"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
-      "slug": "project-manager-luxury-residential-nyc-2",
-      "live": false,
+      "slug": "project-manager-boutique-luxury-residential-nyc",
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -876,11 +916,13 @@
         ],
         "salaryMin": 140000,
         "salaryMax": 160000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-commercial-interiors-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -908,11 +950,13 @@
         ],
         "salaryMin": 130000,
         "salaryMax": 160000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "senior-project-manager-development-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Project Manager",
         "location": "New York, NY",
@@ -940,11 +984,13 @@
         ],
         "salaryMin": 160000,
         "salaryMax": 190000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
-      "slug": "superintendent-luxury-residential-nyc-2",
-      "live": false,
+      "slug": "superintendent-townhouses-private-residences-nyc",
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "New York, NY",
@@ -970,11 +1016,13 @@
           "Strong architectural finish and millwork experience",
           "Able to read architectural and MEP drawings"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "estimator-luxury-residential-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Estimator",
         "location": "New York, NY",
@@ -1000,11 +1048,13 @@
           "Strong knowledge of architectural finishes and Manhattan construction costs",
           "Able to read architectural, structural and MEP drawings"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-project-manager-luxury-residential-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Project Manager",
         "location": "New York, NY",
@@ -1032,11 +1082,13 @@
         ],
         "salaryMin": 90000,
         "salaryMax": 100000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-project-manager-luxury-construction-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Project Manager",
         "location": "New York, NY",
@@ -1062,11 +1114,13 @@
           "Able to read architectural drawings and understand construction schedules",
           "Strong interest in progressing into a Project Manager role"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "director-of-construction-luxury-custom-homes-connecticut",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Director of Construction",
         "location": "Fairfield County, CT",
@@ -1092,11 +1146,13 @@
           "Proven leadership of Project Managers, Superintendents and subcontractors",
           "Strong financial, scheduling, procurement and contract management skills"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "drafter-architectural-millwork-new-jersey",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Drafter",
         "location": "New Jersey",
@@ -1124,7 +1180,9 @@
         ],
         "salaryMin": 70000,
         "salaryMax": 120000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-commercial-interiors-nyc",
@@ -1160,7 +1218,7 @@
     },
     {
       "slug": "project-manager-real-estate-development-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "New York, NY",
@@ -1188,11 +1246,13 @@
         ],
         "salaryMin": 120000,
         "salaryMax": 150000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-luxury-residential-connecticut",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "Fairfield County, CT",
@@ -1220,7 +1280,9 @@
         ],
         "salaryMin": 150000,
         "salaryMax": 160000
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     }
   ]
 }
