@@ -90,6 +90,21 @@ if (airtableConfigured()) {
   console.warn("DATA: Airtable env vars not set; using the saved copy");
 }
 
+// Real roles mirrored from our own Indeed/LinkedIn ads (content/jobs/roles.json, kept current by
+// scripts/jobs-sync.mjs). Nothing is added while the register's "publish" is off, so the sample roles stay.
+// Added after Airtable so they show even when Airtable is unreachable; an Airtable role with the same
+// slug wins.
+try {
+  const { loadRegister, siteJobs } = await import("./jobs-register.mjs");
+  const real = siteJobs(loadRegister());
+  const have = new Set(jobs.map((j) => String(j.slug || j.id)));
+  const added = real.filter((j) => !have.has(j.slug));
+  jobs = jobs.concat(added);
+  if (added.length) jobsSource += ` + ${added.length} from the roles register`;
+} catch (e) {
+  console.warn("DATA: roles register not read (" + e.message + "); real roles left out");
+}
+
 fs.writeFileSync(path.join(outDir, "team.json"), JSON.stringify({ members: team }));
 fs.writeFileSync(path.join(outDir, "jobs.json"), JSON.stringify({ jobs }));
 console.log(`DATA: team ${team.length} (${teamSource}), jobs ${jobs.length} (${jobsSource})`);

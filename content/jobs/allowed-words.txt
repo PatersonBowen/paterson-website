@@ -1,0 +1,21 @@
+# Capitalised words that may appear in website role text. Any other capitalised word (a firm, brand,
+# person or street name) blocks the role until it is removed or, if it is generic, added here.
+# Generic words only: never add a client, competitor, brand or person name.
+# places
+New York NY NYC City Manhattan Brooklyn Queens Bronx Staten Island Long Westchester Garden Nassau Suffolk
+Jersey NJ County Union Northern Southern Central Hudson Valley Connecticut CT Stamford Fairfield
+Boston MA Massachusetts Miami Beach Dade Broward Palm Fort Lauderdale Florida FL South North East West Tri-State
+Upper Lower Side Tribeca Midtown Downtown Hamptons US USA
+# roles and levels
+Senior Junior Assistant Associate Lead Chief Principal Director Head Vice President VP Executive Project Projects
+Manager Managers Management Engineer Engineers Superintendent Superintendents Estimator Estimators Estimating
+Coordinator Construction Preconstruction Operations Field General Foreman MEP Owner's Owner Representative PM PMs APM APMs
+# sectors and terms
+Commercial Residential Luxury Retail Hospitality Office Interiors Interior High-End Fit-Out Fit-Outs Flagship National
+Rollouts Rollout Multifamily Multi-Family Mixed-Use Mixed Use High-Rise Ground-Up Custom Homes Home Waterfront
+Architectural Millwork Casework Woodwork Healthcare Industrial Restaurant Restaurants Fitness Medical Corporate
+Permanent Contract Full-Time Base Salary Bonus Benefits Package
+The Role What You'll Bring Confidential
+RFP RFPs RFI RFIs AWI OSHA LEED DOB TCO P&L CM GC CM/GC CMs GCs
+Microsoft Excel Office On-Screen Takeoff OST AutoCAD Bluebeam Procore Revit PlanSwift Primavera P6 Sage Timberline
+K M B

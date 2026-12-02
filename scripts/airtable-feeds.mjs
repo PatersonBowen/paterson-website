@@ -50,6 +50,8 @@ export async function fetchJobs() {
       sector: f.Sector || "",
       market: f.Market || "",
       employmentType: f["Employment Type"] || "",
+      position: f.Position || "",
+      constructionType: f["Construction Type"] || "",
       scale: f.Scale || "",
       salaryMin: typeof f["Salary Min"] === "number" ? f["Salary Min"] : null,
       salaryMax: typeof f["Salary Max"] === "number" ? f["Salary Max"] : null,
