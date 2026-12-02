@@ -72,6 +72,9 @@ test("open ads only PROPOSE a post; nothing goes live without --approve", () => 
 
 test("approved post: only roles with complete, clean text go on", () => {
   const t = tmp();
+  const reg = JSON.parse(fs.readFileSync(t.reg, "utf8"));
+  role(reg, SUP).copy.description = []; // an unfinished role
+  fs.writeFileSync(t.reg, JSON.stringify(reg));
   const r = sync(t, allOpen, ["--approve", `${EST},${AE},${SUP}`]);
   assert.equal(r.code, 10);
   assert.equal(role(r.reg, EST).live, true);
