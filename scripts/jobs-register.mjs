@@ -88,7 +88,7 @@ export function checkRole(role, clientNames = []) {
   const hasMin = typeof c.salaryMin === "number";
   const hasMax = typeof c.salaryMax === "number";
   if (hasMin !== hasMax) errors.push("salaryMin and salaryMax must both be set or both be left out");
-  else if (!hasMin) warnings.push("no salary stated (the site shows a dash)");
+  else if (!hasMin) errors.push("no salary range (Nelson, 2 Dec 2026: roles without a salary range stay off the site)");
   else if (c.salaryMin > c.salaryMax) errors.push("salaryMin is above salaryMax");
   if (!String(c.position || "").trim()) warnings.push("no position (role will not appear under the Position filter)");
 

@@ -144,6 +144,9 @@ if (!args.includes("--check")) {
       ...(p.ads || []).map((a) => `${a.board} ad ${a.open ? "open" : "closed"} "${a.title}"`),
       ...(p.spottJobId ? [`Spott job ${p.spottStage || "stage unknown"}${p.spottJobName ? ' "' + p.spottJobName + '"' : ""}`] : []),
     ].join("; ");
+    // A role whose text fails the checks (e.g. no salary range) cannot go on the site, so do not ask to post it;
+    // it is listed under the checks below instead.
+    if (shouldBeLive && !approve.has(p.slug) && checkRole(role, clientNames).errors.length) continue;
     if (!approve.has(p.slug)) {
       lines.push(`ASK NELSON: ${shouldBeLive ? "POST" : "REMOVE"} ${p.slug} (${why})`);
       continue;
