@@ -126,7 +126,8 @@ export function toSiteJob(role) {
     scale: "",
     salaryMin: typeof c.salaryMin === "number" ? c.salaryMin : null,
     salaryMax: typeof c.salaryMax === "number" ? c.salaryMax : null,
-    postedAt: c.postedAt,
+    // "Posted" on the site = the day the role went onto the website (Nelson, 2 Dec 2026), not the ad/Spott date.
+    postedAt: role.postedOn || c.postedAt,
     summary: c.summary,
     fullDescription: c.fullDescription,
     description: c.description.filter(Boolean),
