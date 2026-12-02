@@ -136,6 +136,8 @@ if (!args.includes("--check")) {
       lines.push(`PRIVATE ENTRY WITHOUT WEBSITE TEXT: ${p.slug}`);
       continue;
     }
+    // Nelson ruled this role stays off (e.g. a duplicate of an advertised job): never ask to post it.
+    if (p.excluded && role.live !== true) continue;
     const adOpen = (p.ads || []).some((a) => a.open === true);
     const spottLive = LIVE_STAGES.has(String(p.spottStage || ""));
     const shouldBeLive = adOpen || spottLive;
