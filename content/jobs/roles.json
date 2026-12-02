@@ -203,6 +203,1024 @@
       },
       "postedOn": "2026-12-02",
       "removedOn": null
+    },
+    {
+      "slug": "senior-estimator-commercial-interiors-nyc",
+      "live": false,
+      "copy": {
+        "title": "Senior Estimator",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial Interiors & Fit-Out",
+        "position": "Senior Estimator",
+        "constructionType": "Commercial Interiors",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-21",
+        "summary": "Lead estimating and preconstruction on complex commercial interior fit-outs for a New York City general contractor.",
+        "fullDescription": "Paterson has partnered with a New York City general contractor specializing in commercial construction and interior fit-outs. You'll lead estimating and preconstruction on complex, MEP-heavy commercial projects, working closely with project executives, project managers, architects, engineers and subcontractors.",
+        "description": [
+          "Prepare conceptual, schematic and detailed estimates, including quantity takeoffs from architectural, structural and MEP drawings.",
+          "Develop trade-by-trade budgets and solicit and analyze subcontractor and vendor proposals.",
+          "Carry out bid leveling and scope comparison, identifying scope gaps, exclusions and cost risks.",
+          "Support subcontractor negotiations, buyout and value engineering options.",
+          "Track market pricing for labor and materials, and support the handover from estimating to project execution."
+        ],
+        "requirements": [
+          "7+ years of construction estimating experience",
+          "Strong NYC commercial construction and interior fit-out experience",
+          "Experience estimating MEP-heavy projects",
+          "Strong subcontractor relationships and knowledge of NYC construction costs",
+          "Strong drawing and specification interpretation skills"
+        ]
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-manhattan",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "Manhattan, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-04",
+        "summary": "Run field operations on high-end apartments, penthouses, townhouses and gut renovations across Manhattan.",
+        "fullDescription": "Paterson has partnered with a Manhattan luxury residential contractor. You'll run day-to-day site operations on high-end apartments, penthouses, townhouses and full gut renovations, managing trades, sequencing, logistics and quality. The package is $140,000 to $165,000 base.",
+        "description": [
+          "Manage daily field operations, site logistics and sequencing.",
+          "Coordinate subcontractors, vendors and architectural, structural and MEP trades.",
+          "Maintain project schedules, production and daily reports.",
+          "Monitor workmanship and quality, resolve field conflicts and coordinate inspections.",
+          "Work with architects, designers and owners to deliver the design intent, through punch list and closeout."
+        ],
+        "requirements": [
+          "7+ years of NYC construction experience",
+          "Superintendent experience on luxury residential projects",
+          "Manhattan apartment, penthouse, townhouse or gut renovation experience",
+          "Strong architectural finish and trade management experience",
+          "Strong drawing interpretation skills"
+        ],
+        "salaryMin": 140000,
+        "salaryMax": 165000
+      }
+    },
+    {
+      "slug": "estimator-construction-management-nyc",
+      "live": false,
+      "copy": {
+        "title": "Estimator",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Construction Management",
+        "position": "Estimator",
+        "constructionType": "Commercial",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-14",
+        "summary": "Build accurate, competitive estimates on complex projects for a New York City construction manager and general contractor.",
+        "fullDescription": "Paterson has partnered with a New York City construction management and general contracting firm. You'll join the preconstruction team, developing estimates across complex commercial, residential, healthcare, hospitality, institutional and life sciences projects.",
+        "description": [
+          "Prepare conceptual, schematic, design development and guaranteed maximum price estimates.",
+          "Carry out quantity takeoffs from drawings, specifications and bid documents.",
+          "Develop scopes of work and bid packages, and solicit, level and analyze subcontractor and vendor bids.",
+          "Carry out value engineering, constructability reviews and cost and schedule risk analysis.",
+          "Maintain estimating databases, historical cost data and market pricing, and support procurement and buyout."
+        ],
+        "requirements": [
+          "3+ years of construction estimating experience",
+          "Experience with a NYC GC or CM preferred",
+          "Experience with conceptual and detailed estimating and quantity takeoffs",
+          "Ability to read architectural, structural and MEP drawings",
+          "A degree in Construction Management, Engineering or a related field is preferred"
+        ]
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-hospitality-nyc",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential & Hospitality",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead field operations on luxury residential and hospitality projects across New York City.",
+        "fullDescription": "Paterson has partnered with a New York City builder of luxury residential and hospitality projects. You'll take ownership of site operations on design-led work with custom finishes and architectural millwork, from trade coordination and logistics through to closeout.",
+        "description": [
+          "Manage daily site operations, construction sequencing and site logistics.",
+          "Coordinate subcontractors, trades and vendors, including architectural finishes and millwork.",
+          "Monitor quality and workmanship, resolve field conflicts and coordinate inspections.",
+          "Manage material deliveries, daily reports and site documentation, keeping a clean, safe and organized jobsite.",
+          "Work with Project Managers, architects and designers to deliver the design intent, through punch list and closeout."
+        ],
+        "requirements": [
+          "5+ years of NYC field construction experience",
+          "Superintendent experience on luxury residential or hospitality projects",
+          "Experience with apartments, townhouses, private residences or high-end interiors",
+          "Strong subcontractor management and drawing interpretation skills",
+          "Finish and millwork experience preferred"
+        ]
+      }
+    },
+    {
+      "slug": "senior-project-manager-luxury-residential-nyc",
+      "live": false,
+      "copy": {
+        "title": "Senior Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Senior Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-21",
+        "summary": "Lead high-end luxury residential projects across New York City, from preconstruction through closeout.",
+        "fullDescription": "Paterson has partnered with a New York City luxury residential construction management firm. You'll take ownership of high-end residential projects from preconstruction through closeout, managing schedule, budget, subcontractors, design coordination and private clients. The package is $170,000 to $180,000 base.",
+        "description": [
+          "Lead luxury residential projects from preconstruction through completion and closeout.",
+          "Manage schedules, budgets, commitments, change orders and financial reporting.",
+          "Coordinate architects, interior designers, engineers, consultants, vendors and subcontractors, and lead weekly project meetings.",
+          "Manage subcontractor procurement, scopes and contracts, and review drawings, RFIs, submittals and shop drawings.",
+          "Oversee high-end finishes such as millwork, stone and cabinetry, through quality inspections, punch list and closeout."
+        ],
+        "requirements": [
+          "8+ years of construction and project management experience",
+          "Strong NYC luxury residential experience on townhouses, apartments, penthouses or private residences",
+          "Experience coordinating MEP, millwork, stone, cabinetry and specialty trades",
+          "Strong scheduling, budgeting, cost-control and client-management skills",
+          "A degree in construction management, engineering, architecture or a related field is preferred"
+        ],
+        "salaryMin": 170000,
+        "salaryMax": 180000
+      }
+    },
+    {
+      "slug": "door-hardware-detailer-architectural-millwork-hudson-valley",
+      "live": false,
+      "copy": {
+        "title": "Door, Frame & Hardware Detailer",
+        "location": "Hudson Valley, NY",
+        "market": "Hudson Valley",
+        "sector": "Architectural Millwork",
+        "position": "Drafter",
+        "constructionType": "Interiors / Millwork",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-14",
+        "summary": "Detail and coordinate commercial doors, frames and hardware for an architectural millwork firm serving New York City.",
+        "fullDescription": "Paterson has partnered with an architectural millwork company in the Hudson Valley producing custom commercial millwork, doors and frames for projects across New York City. You'll detail and coordinate door, frame and hardware packages, catching problems before they reach the shop or the jobsite. Door, frame and hardware knowledge matters more than advanced CAD skills.",
+        "description": [
+          "Detail and coordinate commercial wood doors, frames and architectural hardware.",
+          "Review architectural drawings, door schedules, specifications and hardware sets, and flag conflicts or missing information before release.",
+          "Prepare door and frame elevations, sections, details and shop drawings in AutoCAD, or direct the drafting team.",
+          "Coordinate door and hardware conditions with surrounding walls, millwork and other trades.",
+          "Incorporate architect, consultant and GC comments into revisions, working with project management, production and hardware suppliers."
+        ],
+        "requirements": [
+          "3+ years of experience with commercial doors, frames, hardware, architectural millwork or construction detailing",
+          "Ability to read architectural drawings, specifications, door schedules and hardware schedules",
+          "Working knowledge of AutoCAD",
+          "Ability to manage multiple projects and deadlines",
+          "NYC commercial construction experience is a plus"
+        ]
+      }
+    },
+    {
+      "slug": "project-manager-luxury-residential-renovation-manhattan",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "Manhattan, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead high-end apartment, townhouse and brownstone renovations in Manhattan, from preconstruction through closeout.",
+        "fullDescription": "Paterson has partnered with a Manhattan luxury residential renovation contractor. You'll lead two to three concurrent gut renovations of apartments, townhouses, brownstones, co-ops and condominiums, working directly with clients, architects, designers and building management.",
+        "description": [
+          "Lead luxury residential renovations from preconstruction through punch list, turnover and closeout.",
+          "Manage schedules, budgets, procurement, change orders and financial reporting across several concurrent projects.",
+          "Coordinate Superintendents, subcontractors and vendors, and MEP trades with architectural finishes.",
+          "Manage client, architect, designer and building management relationships, including building logistics and approvals.",
+          "Maintain project documentation in Procore, quality control standards and OSHA safety requirements."
+        ],
+        "requirements": [
+          "4+ years of project management experience in Manhattan luxury residential renovation",
+          "Experience managing 2-3 projects at once",
+          "Full-gut apartment, townhouse, brownstone, co-op or condominium experience",
+          "OSHA 30",
+          "Strong Procore, Bluebeam, Microsoft Project and Microsoft Office skills"
+        ]
+      }
+    },
+    {
+      "slug": "superintendent-ground-up-mixed-use-nyc",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Ground-Up Multifamily & Mixed-Use",
+        "position": "Superintendent",
+        "constructionType": "Ground-Up Residential / Commercial",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-17",
+        "summary": "Run field operations on large-scale commercial, residential and mixed-use projects across New York City.",
+        "fullDescription": "Paterson has partnered with a New York City firm delivering large-scale commercial, residential and mixed-use construction. You'll run day-to-day site operations on ground-up and redevelopment projects, from mobilization through turnover. The package is $160,000 to $190,000 base.",
+        "description": [
+          "Manage daily field operations from mobilization through completion and turnover.",
+          "Direct subcontractors, vendors and field personnel, and manage site logistics, deliveries and manpower.",
+          "Maintain the project schedule and lead daily and weekly subcontractor coordination meetings.",
+          "Coordinate structural, architectural, MEP and specialty trades, and review drawings, submittals and RFIs.",
+          "Enforce site safety and OSHA requirements, and coordinate inspections, testing, commissioning and closeout."
+        ],
+        "requirements": [
+          "7+ years of construction experience with strong NYC experience",
+          "Superintendent experience on large-scale ground-up multifamily, residential, commercial or mixed-use projects",
+          "Projects of $50M+ preferred; $100M+ highly attractive",
+          "Strong architectural, structural and MEP coordination skills",
+          "OSHA 30 preferred"
+        ],
+        "salaryMin": 160000,
+        "salaryMax": 190000
+      }
+    },
+    {
+      "slug": "project-manager-luxury-residential-manhattan",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "Manhattan, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-22",
+        "summary": "Oversee high-end apartment, penthouse and townhouse projects in Manhattan, from preconstruction through completion.",
+        "fullDescription": "Paterson has partnered with a Manhattan luxury residential builder. You'll oversee high-end residential construction and renovation projects from preconstruction through completion, coordinating clients, architects, interior designers, subcontractors and the field team.",
+        "description": [
+          "Oversee high-end residential construction and renovation projects from preconstruction through completion.",
+          "Coordinate clients, architects, interior designers, consultants, subcontractors and the field team.",
+          "Manage schedules, budgets and procurement.",
+          "Manage contracts, change orders and project delivery."
+        ],
+        "requirements": [
+          "7+ years of construction project management experience",
+          "NYC luxury residential experience on apartments, penthouses, townhouses or custom homes",
+          "Experience working directly with architects and interior designers",
+          "Strong budgeting, scheduling and cost-control experience",
+          "Experience with high-end finishes, millwork and bespoke interiors"
+        ]
+      }
+    },
+    {
+      "slug": "mep-superintendent-commercial-interiors-nyc",
+      "live": false,
+      "copy": {
+        "title": "MEP Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial Interiors",
+        "position": "MEP Superintendent",
+        "constructionType": "Commercial Interiors",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-21",
+        "summary": "Lead MEP field operations on complex commercial construction and interior fit-out projects in New York City.",
+        "fullDescription": "Paterson has partnered with a New York City general contractor delivering commercial construction and interior fit-out projects. You'll oversee mechanical, electrical, plumbing and building systems in the field, making sure every system is properly sequenced, coordinated, installed, tested and commissioned, often within active buildings. Base salary from $170,000.",
+        "description": [
+          "Manage MEP field operations and coordinate mechanical, electrical and plumbing subcontractors.",
+          "Review MEP drawings, specifications, shop drawings and coordination documents, and resolve clashes and field coordination issues.",
+          "Manage the sequencing and installation of mechanical, plumbing, electrical and fire protection systems, including equipment deliveries and long-lead materials.",
+          "Coordinate testing, balancing, commissioning and inspections, and support closeout documentation.",
+          "Maintain MEP schedules, review RFIs and submittals, and coordinate shutdowns in active buildings."
+        ],
+        "requirements": [
+          "7+ years of MEP construction experience, ideally as an MEP Superintendent",
+          "NYC commercial interiors, tenant improvement or complex renovation experience",
+          "Strong mechanical, electrical and plumbing knowledge, with strong drawing and coordination skills",
+          "Strong knowledge of NYC codes and construction practices",
+          "Experience working in occupied or active buildings preferred"
+        ]
+      }
+    },
+    {
+      "slug": "project-manager-luxury-residential-nyc",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-08-31",
+        "summary": "Lead high-end apartment, townhouse and penthouse renovations in New York City from preconstruction through closeout.",
+        "fullDescription": "Paterson has partnered with a luxury residential builder in New York City. You'll take ownership of high-end apartment, condominium, co-op, townhouse and penthouse renovations from preconstruction through closeout, coordinating clients, architects, designers and trades to deliver highly detailed interiors on time and within budget. The package is $140,000 to $160,000 base.",
+        "description": [
+          "Manage luxury residential renovation projects from preconstruction through completion, owning budget, schedule, procurement and quality.",
+          "Coordinate architects, interior designers, owners, consultants, subcontractors and vendors, and lead regular project meetings.",
+          "Manage subcontractor procurement, buyout, scope review, change orders and contract administration.",
+          "Coordinate custom millwork, cabinetry, stone, plaster and finishes, and manage long-lead materials and fabrication schedules.",
+          "Work closely with Superintendents on schedule and quality, and drive punch list, closeout and turnover."
+        ],
+        "requirements": [
+          "5+ years of construction project management experience",
+          "Strong background in NYC luxury residential construction and renovation",
+          "Comfortable managing budgets, schedules, change orders and procurement",
+          "Ability to read architectural and MEP drawings, with strong client-facing skills",
+          "Millwork, cabinetry, stone, plaster and custom finish experience is highly desirable"
+        ],
+        "salaryMin": 140000,
+        "salaryMax": 160000
+      }
+    },
+    {
+      "slug": "project-manager-luxury-construction-nyc",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-30",
+        "summary": "Manage complex, high-quality luxury construction and renovation projects across New York City.",
+        "fullDescription": "Paterson has partnered with a New York City construction management firm delivering complex, high-quality luxury projects. You'll oversee townhouse, apartment and historic building work from preconstruction through closeout, coordinating budgets, schedules, subcontractors, design teams and field operations. Base salary from $150,000.",
+        "description": [
+          "Manage construction projects from preconstruction through closeout, developing and maintaining budgets and schedules.",
+          "Coordinate owners, architects, engineers, consultants and subcontractors, and lead project meetings.",
+          "Manage procurement, bidding and subcontractor buyout, along with change orders and scope changes.",
+          "Review drawings, specifications, RFIs and submittals, and coordinate structural, architectural and MEP scopes.",
+          "Support constructability reviews and value engineering, and manage punch list, closeout and turnover."
+        ],
+        "requirements": [
+          "5+ years of NYC construction project management experience",
+          "Luxury residential, complex renovation or high-end construction experience",
+          "Experience with townhouses, apartments or historic buildings preferred",
+          "Structural renovation, MEP upgrade or full-building renovation experience beneficial",
+          "Strong subcontractor and consultant management, with a strong grasp of NYC construction processes"
+        ]
+      }
+    },
+    {
+      "slug": "assistant-project-manager-luxury-residential-hospitality-nyc",
+      "live": false,
+      "copy": {
+        "title": "Assistant Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential & Hospitality",
+        "position": "Assistant Project Manager",
+        "constructionType": "High-End Residential / Hospitality",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-29",
+        "summary": "Support luxury residential and hospitality construction projects in New York City from preconstruction through closeout.",
+        "fullDescription": "Paterson has partnered with a New York City luxury residential and hospitality builder. You'll work alongside Project Managers, Superintendents, architects, designers and trades on documentation, procurement, scheduling and construction administration, with room to grow in high-end construction. The package is $90,000 to $110,000 base.",
+        "description": [
+          "Support Project Managers from preconstruction through closeout, assisting with budgets and schedules.",
+          "Coordinate RFIs, submittals, change orders and project documentation, and review drawings and specifications.",
+          "Assist with subcontractor procurement and buyout, material deliveries and tracking of long-lead items.",
+          "Coordinate architects, designers, consultants and subcontractors, and attend project meetings.",
+          "Work with Superintendents on field coordination, and support quality control, punch list and turnover."
+        ],
+        "requirements": [
+          "2+ years of NYC construction experience",
+          "Assistant Project Manager, Project Engineer or Project Coordinator background",
+          "Luxury residential, hospitality or high-end interior experience preferred",
+          "Ability to read construction drawings, with familiarity with RFIs, submittals and change orders",
+          "Strong organizational and communication skills"
+        ],
+        "salaryMin": 90000,
+        "salaryMax": 110000
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-nyc",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead day-to-day field operations on high-end residential construction projects across New York City.",
+        "fullDescription": "Paterson has partnered with a New York City luxury residential general contractor and construction manager. This is a hands-on role for a Superintendent who takes pride in craftsmanship and finish quality, running subcontractors, site safety, the field schedule and quality standards on high-end apartments, townhouses and private residences. Base salary from $150,000.",
+        "description": [
+          "Lead day-to-day field operations, managing subcontractors, vendors, trades and site personnel.",
+          "Maintain the project schedule, identify sequencing issues and keep the Project Manager updated on field progress.",
+          "Coordinate millwork, cabinetry, stone, tile, flooring, hardware and specialty finishes, and resolve MEP field conflicts.",
+          "Run regular quality-control inspections and keep a clean, organized and professional jobsite.",
+          "Manage site logistics, deliveries and building access, and drive punch list work through to closeout."
+        ],
+        "requirements": [
+          "5+ years of Superintendent experience in NYC construction",
+          "Luxury residential experience strongly preferred, including high-end apartment, townhouse or gut renovations",
+          "Excellent knowledge of interior finishes and strong MEP coordination experience",
+          "Strong subcontractor coordination, communication and client-facing skills",
+          "OSHA 30 preferred"
+        ]
+      }
+    },
+    {
+      "slug": "assistant-project-manager-commercial-office-interiors-nyc",
+      "live": false,
+      "copy": {
+        "title": "Assistant Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial Interiors",
+        "position": "Assistant Project Manager",
+        "constructionType": "Commercial Interiors",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Support delivery of commercial interior and office construction projects across New York City.",
+        "fullDescription": "Paterson has partnered with a New York City commercial interiors general contractor and construction manager. You'll support Project Managers, Superintendents and clients on commercial interior, tenant improvement and corporate office projects from preconstruction through closeout, taking on greater project responsibility. The package is $100,000 to $120,000 base.",
+        "description": [
+          "Support Project Managers with day-to-day project management and administration.",
+          "Assist with RFIs, submittals, change orders and project documentation, and review drawings, specifications and scopes of work.",
+          "Assist with subcontractor procurement and buyout, and track material procurement and long-lead items.",
+          "Assist with budgets, commitments, invoices and cost tracking, and maintain project logs and schedules.",
+          "Coordinate with Superintendents, subcontractors and building management, and support punch list and closeout."
+        ],
+        "requirements": [
+          "2-5+ years of NYC construction experience",
+          "Commercial interiors, tenant improvement or office construction experience preferred",
+          "General contractor or construction management background",
+          "Procore, Bluebeam or similar construction software experience",
+          "A degree in Construction Management, Engineering, architecture or a related field is preferred"
+        ],
+        "salaryMin": 100000,
+        "salaryMax": 120000
+      }
+    },
+    {
+      "slug": "assistant-project-manager-luxury-residential-manhattan",
+      "live": false,
+      "copy": {
+        "title": "Assistant Project Manager",
+        "location": "Manhattan, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Assistant Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Support high-end residential renovation projects across Manhattan from preconstruction through punch list and closeout.",
+        "fullDescription": "Paterson has partnered with a high-end residential general contractor in Manhattan. You'll work with Project Managers, Superintendents, architects, designers and clients on luxury apartment, townhouse and brownstone renovations, building a long-term career in luxury residential project management.",
+        "description": [
+          "Support Project Managers from preconstruction through completion, assisting with schedules, budgets and procurement.",
+          "Coordinate subcontractors, vendors, architects, designers and building management.",
+          "Assist with change orders, RFIs, submittals, project documentation and daily reporting.",
+          "Coordinate MEP trades with architectural finishes, and assist with material takeoffs, purchasing and deliveries.",
+          "Work with the Superintendent on site activities, and assist with quality control, safety and punch list management."
+        ],
+        "requirements": [
+          "2+ years of construction experience, ideally as an Assistant Project Manager",
+          "Manhattan luxury residential renovation experience strongly preferred",
+          "Ability to read architectural and construction drawings",
+          "OSHA 30 preferred",
+          "Experience with Procore, Bluebeam, Microsoft Project and Excel"
+        ]
+      }
+    },
+    {
+      "slug": "project-manager-luxury-residential-gut-renovation-nyc",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-06",
+        "summary": "Lead complex luxury residential construction projects across New York City from preconstruction through closeout.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You'll manage highly detailed apartment, townhouse and private residence projects where craftsmanship, architectural finishes, budget control and client service are critical, coordinating owners, architects, interior designers and trades. Base salary from $150,000.",
+        "description": [
+          "Manage luxury residential construction projects from preconstruction through closeout, developing and maintaining budgets and schedules.",
+          "Coordinate owners, architects, interior designers, consultants and subcontractors, and lead project meetings.",
+          "Manage procurement, subcontractor buyout, RFIs, submittals and change orders.",
+          "Coordinate architectural, structural and MEP scopes, along with long-lead materials and custom architectural elements.",
+          "Work closely with Superintendents, drive quality control and design intent, and manage punch list, closeout and turnover."
+        ],
+        "requirements": [
+          "5+ years of construction project management experience",
+          "NYC luxury residential experience on apartments, townhouses, private residences or full gut renovations",
+          "Strong high-end interior and architectural finish experience",
+          "Strong subcontractor and vendor management experience",
+          "Excellent organization, communication and client management skills"
+        ]
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-manhattan-2",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "Manhattan, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-22",
+        "summary": "Lead field operations on high-end residential construction and renovation projects in Manhattan.",
+        "fullDescription": "Paterson has partnered with a luxury residential builder in New York City. You'll run the day-to-day jobsite on high-end apartment, penthouse, townhouse and custom home projects, working closely with Project Managers, architects, interior designers and homeowners.",
+        "description": [
+          "Manage the day-to-day jobsite and site logistics.",
+          "Manage subcontractors and trade coordination.",
+          "Own field scheduling, sequencing and quality control.",
+          "Work closely with Project Managers, architects, interior designers and homeowners."
+        ],
+        "requirements": [
+          "7+ years of construction experience",
+          "NYC luxury residential experience on high-end apartment, penthouse, townhouse or custom home projects",
+          "High-end finishes, bespoke details and interior construction experience",
+          "Strong subcontractor coordination, scheduling and quality-control skills",
+          "Experience working with architects, designers and private clients"
+        ]
+      }
+    },
+    {
+      "slug": "senior-project-manager-luxury-residential-nyc-2",
+      "live": false,
+      "copy": {
+        "title": "Senior Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Senior Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-15",
+        "summary": "Lead complex luxury residential renovations, penthouses and townhouses for a New York City general contractor.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You'll lead complex high-end projects, from full gut renovations to penthouses and townhouses, with significant responsibility for financial performance, scheduling, procurement and coordination with owners, architects and interior designers. The package is $180,000 to $210,000 base.",
+        "description": [
+          "Lead luxury residential projects from preconstruction through closeout, turnover and punch list.",
+          "Manage project budgets, schedules, costs, commitments and financial performance.",
+          "Coordinate owners, architects, interior designers, consultants and subcontractors, and lead project meetings.",
+          "Manage subcontractor procurement, buyout and contracts, and review drawings, specifications, RFIs, submittals and change orders.",
+          "Drive quality control and design intent, support value engineering, and mentor junior project staff."
+        ],
+        "requirements": [
+          "8+ years of construction project management experience",
+          "Strong NYC luxury residential or high-end interior construction experience",
+          "Full gut renovation, penthouse, townhouse or luxury apartment experience",
+          "Strong architectural finish knowledge",
+          "Experience managing budgets, schedules and subcontractors in a client and design-team facing role"
+        ],
+        "salaryMin": 180000,
+        "salaryMax": 210000
+      }
+    },
+    {
+      "slug": "senior-project-manager-high-end-residential-renovation-nyc",
+      "live": false,
+      "copy": {
+        "title": "Senior Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Senior Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead high-end apartment, townhouse and private residence renovations for a New York City luxury residential contractor.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You'll take ownership of complex high-end residential renovations from preconstruction through completion, managing budgets, schedules, procurement, subcontractors, design coordination and client relationships. Base salary from $180,000.",
+        "description": [
+          "Lead luxury residential projects from preconstruction through final completion, closeout and turnover.",
+          "Manage budgets, schedules, buyout, procurement, contracts and cost control, including long-lead and specialty materials.",
+          "Coordinate architects, interior designers, engineers, consultants, clients and building management.",
+          "Manage RFIs, submittals, shop drawings, change orders and project documentation, and coordinate custom millwork, stone, plaster and other high-end finishes.",
+          "Work closely with the Superintendent on field execution, and mentor APMs and junior project staff."
+        ],
+        "requirements": [
+          "7+ years of construction project management experience",
+          "Significant NYC luxury residential experience on apartment, condominium, co-op, townhouse or penthouse renovations",
+          "Strong understanding of luxury finishes, custom millwork and interior construction",
+          "Strong financial, commercial and client-facing skills",
+          "A degree in Construction Management, Engineering, architecture or a related field is preferred"
+        ]
+      }
+    },
+    {
+      "slug": "senior-superintendent-luxury-residential-hospitality-nyc",
+      "live": false,
+      "copy": {
+        "title": "Senior Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential & Hospitality",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Provide senior field leadership on luxury residential and hospitality projects in New York City.",
+        "fullDescription": "Paterson has partnered with a luxury residential and hospitality builder in New York City. You'll provide senior field leadership across complex apartments, townhouses, private residences and high-end interior renovations, leading Superintendents and subcontractors and setting the standard for quality, safety, schedule and workmanship.",
+        "description": [
+          "Oversee daily site operations, construction sequencing, site logistics and long-lead material coordination.",
+          "Lead and mentor Superintendents and field personnel, and coordinate major subcontractors and vendors.",
+          "Review drawings and specifications, and coordinate architectural, structural and MEP scopes.",
+          "Maintain project schedules and production targets, and drive quality control, workmanship and site safety.",
+          "Coordinate custom millwork and high-end finishes, support preconstruction planning, and lead punch list and closeout."
+        ],
+        "requirements": [
+          "10+ years of construction field experience, with a Senior Superintendent or General Superintendent background",
+          "Strong NYC luxury residential experience on high-value apartments, townhouses, private residences or hospitality",
+          "Strong high-end finish and millwork knowledge",
+          "Proven ability to lead multiple trades and field teams",
+          "Strong understanding of sequencing, logistics and MEP coordination"
+        ]
+      }
+    },
+    {
+      "slug": "project-manager-luxury-residential-nyc-2",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Project Manager",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Run high-end apartment, townhouse and gut renovation projects for a boutique luxury residential contractor in New York City.",
+        "fullDescription": "Paterson has partnered with a boutique luxury residential general contractor in New York City. You'll take ownership of high-end renovations, townhouses, apartments and private residences from preconstruction through completion, keeping control of schedule, budget, quality and communication with clients and design teams. The package is $140,000 to $160,000 base.",
+        "description": [
+          "Manage luxury residential renovations, townhouses, apartments and private residences from preconstruction through completion.",
+          "Develop and maintain detailed schedules, and lead project kickoff and weekly coordination meetings.",
+          "Manage budgets, buyout, procurement, change orders and cost tracking, including long-lead materials and custom millwork.",
+          "Coordinate architects, interior designers, engineers, consultants, subcontractors and vendors, and work closely with the Superintendent on site.",
+          "Manage RFIs, submittals, inspections, punch lists and closeout."
+        ],
+        "requirements": [
+          "5+ years of construction project management experience",
+          "NYC luxury residential experience strongly preferred",
+          "Strong knowledge of luxury finishes, millwork, MEP coordination and custom fabrication",
+          "Excellent client-facing communication and attention to detail",
+          "A degree in Construction Management, Engineering, architecture or a related field is preferred"
+        ],
+        "salaryMin": 140000,
+        "salaryMax": 160000
+      }
+    },
+    {
+      "slug": "project-manager-commercial-interiors-nyc",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial Interiors",
+        "position": "Project Manager",
+        "constructionType": "Commercial Interiors",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead commercial interior, tenant improvement and corporate office projects for a New York City contractor.",
+        "fullDescription": "Paterson has partnered with a commercial interiors construction management and general contracting firm in New York City. You'll own tenant improvements, corporate offices and building repositioning projects from preconstruction through completion, managing budgets, schedules, procurement, subcontractors and client relationships. The package is $130,000 to $160,000 base.",
+        "description": [
+          "Lead commercial interior projects from preconstruction through closeout, as primary point of contact for clients, architects and consultants.",
+          "Manage budgets, schedules, costs, commitments, billing and forecasting.",
+          "Manage subcontractor procurement, buyout, contract administration and long-lead deliveries.",
+          "Manage RFIs, submittals and change orders, and lead owner, architect and subcontractor meetings.",
+          "Coordinate with Superintendents, landlords, tenants and building management, and oversee punch list and closeout."
+        ],
+        "requirements": [
+          "5-10+ years of NYC construction experience with a GC or CM",
+          "Strong commercial interiors or tenant improvement experience",
+          "Experience managing projects from approximately $1M to $20M+",
+          "Corporate office, hospitality, retail or amenity experience",
+          "Experience with Procore, Bluebeam or similar construction software"
+        ],
+        "salaryMin": 130000,
+        "salaryMax": 160000
+      }
+    },
+    {
+      "slug": "senior-project-manager-development-nyc",
+      "live": false,
+      "copy": {
+        "title": "Senior Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial, Residential & Mixed-Use",
+        "position": "Senior Project Manager",
+        "constructionType": "Mixed-Use",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead complex construction and development projects for a real estate developer across the New York metropolitan area.",
+        "fullDescription": "Paterson has partnered with a real estate development and construction management firm in New York. You'll lead complex, high-value construction and development projects across the New York metropolitan area, managing budget, schedule, procurement, risk and design coordination while working closely with senior leadership, development, finance and design teams. The package is $160,000 to $190,000 base.",
+        "description": [
+          "Lead construction and development projects from preconstruction through completion, setting execution plans, budgets and schedules.",
+          "Manage cost forecasts, commitments and financial reporting, and prepare executive-level project updates.",
+          "Lead procurement, buyout and contracting, and oversee architects, engineers, consultants, contractors and subcontractors.",
+          "Direct RFIs, submittals, change orders, payment applications and claims, and lead constructability reviews and value engineering.",
+          "Coordinate permitting, inspections, commissioning and closeout, and mentor Project Managers, APMs and junior staff."
+        ],
+        "requirements": [
+          "8+ years of construction project management experience, with significant NYC experience",
+          "Background with a major developer, GC, construction manager or owner's representative",
+          "Ground-up, multifamily, commercial, mixed-use, institutional or major renovation experience",
+          "Strong command of contracts, procurement, scheduling and project controls",
+          "Proficiency with Primavera P6, Procore, Bluebeam and Excel"
+        ],
+        "salaryMin": 160000,
+        "salaryMax": 190000
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-nyc-2",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Superintendent",
+        "constructionType": "High-End Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-06",
+        "summary": "Run day-to-day site operations on luxury residential and high-end interior projects in New York City.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You'll manage day-to-day site operations on townhouses, private residences and full gut renovations, coordinating trades and keeping schedule, quality and design intent on track. Base salary from $150,000.",
+        "description": [
+          "Manage daily field operations, construction sequencing and site logistics on luxury residential projects.",
+          "Coordinate subcontractors, trades, vendors and site personnel, and maintain schedules and daily production.",
+          "Review architectural, structural and MEP drawings, and identify and resolve field conflicts.",
+          "Monitor quality and workmanship, including custom millwork, cabinetry and architectural finishes.",
+          "Coordinate inspections, keep daily reports, maintain a clean and safe jobsite, and lead punch list and closeout."
+        ],
+        "requirements": [
+          "5+ years of NYC construction field experience as a Superintendent or Senior Superintendent",
+          "Luxury residential or high-end interior construction experience",
+          "Experience with townhouses, private residences, apartments or gut renovations",
+          "Strong architectural finish and millwork experience",
+          "Able to read architectural and MEP drawings"
+        ]
+      }
+    },
+    {
+      "slug": "estimator-luxury-residential-nyc",
+      "live": false,
+      "copy": {
+        "title": "Estimator",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential & High-End Interiors",
+        "position": "Estimator",
+        "constructionType": "Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-11",
+        "summary": "Price luxury apartments, penthouses, townhouses and gut renovations for a high-end residential builder in New York City.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You’ll lead estimating on high-end apartments, penthouses, townhouses and full gut renovations, from conceptual budgets through subcontractor pricing, buyout and handover to the project team.",
+        "description": [
+          "Prepare conceptual, schematic and detailed estimates, including quantity takeoffs and trade-by-trade budgets.",
+          "Review architectural, structural and MEP drawings and identify cost and constructability risks.",
+          "Solicit and analyze subcontractor pricing, compare proposals and identify scope gaps.",
+          "Support subcontractor negotiations and buyout, and develop value engineering options.",
+          "Review exclusions, assumptions and change-order exposure, and support the handover from estimating to operations."
+        ],
+        "requirements": [
+          "5+ years of construction estimating experience in New York City",
+          "Luxury residential or high-end interior construction experience",
+          "Experience estimating full gut renovations, apartments, penthouses or townhouses",
+          "Strong knowledge of architectural finishes and Manhattan construction costs",
+          "Able to read architectural, structural and MEP drawings"
+        ]
+      }
+    },
+    {
+      "slug": "assistant-project-manager-luxury-residential-nyc",
+      "live": false,
+      "copy": {
+        "title": "Assistant Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Assistant Project Manager",
+        "constructionType": "Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Support the delivery of high-end apartment, townhouse and penthouse renovations for a luxury residential builder in New York City.",
+        "fullDescription": "Paterson has partnered with a luxury residential general contractor in New York City. You’ll support the Project Managers on high-end residential renovations from pre-construction through completion, with exposure to complex custom interiors, architectural millwork and premium finishes. The package is $90,000 to $100,000 base.",
+        "description": [
+          "Assist with project schedules, budgets, procurement, subcontractor buyout and project documentation.",
+          "Review drawings, specifications, submittals and shop drawings, and manage RFIs, change orders and meeting minutes.",
+          "Track project costs, commitments and invoices, and maintain project logs.",
+          "Coordinate material selections, samples and long-lead items, including custom millwork, cabinetry, stone and hardware.",
+          "Visit site with the Superintendent, help with quality control and punch lists, and support closeout and turnover."
+        ],
+        "requirements": [
+          "2-5+ years of construction project management experience; NYC experience preferred",
+          "Luxury residential, interior construction or high-end commercial experience strongly preferred",
+          "Experience with condominium, co-op, townhouse, penthouse or apartment renovations",
+          "Strong understanding of construction drawings, specifications, RFIs, submittals and change orders",
+          "Experience with Procore, Bluebeam, Excel or similar construction software preferred"
+        ],
+        "salaryMin": 90000,
+        "salaryMax": 100000
+      }
+    },
+    {
+      "slug": "assistant-project-manager-luxury-construction-nyc",
+      "live": false,
+      "copy": {
+        "title": "Assistant Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Luxury Residential",
+        "position": "Assistant Project Manager",
+        "constructionType": "Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-28",
+        "summary": "Support complex, high-quality luxury projects for a construction management firm in New York City, with a path to Project Manager.",
+        "fullDescription": "Paterson has partnered with a construction management firm delivering complex, luxury projects in New York City. You’ll work alongside the Project Managers and field teams on documentation, procurement, scheduling and cost control, with a clear path to stepping up into a Project Manager role. Base salary from $100,000.",
+        "description": [
+          "Support the Project Managers throughout the project lifecycle, assisting with budgets, schedules and cost tracking.",
+          "Coordinate RFIs, submittals, change orders and project documentation, and review drawings and specifications.",
+          "Assist with subcontractor procurement and buyout, and coordinate vendors and material deliveries.",
+          "Attend project meetings, prepare meeting documentation and track outstanding items.",
+          "Coordinate with Superintendents, architects and consultants, and support quality control, punch list and turnover."
+        ],
+        "requirements": [
+          "2+ years of NYC construction experience",
+          "Assistant Project Manager, Project Engineer or Project Coordinator experience",
+          "Luxury residential, commercial interiors or complex renovation experience preferred",
+          "Able to read architectural drawings and understand construction schedules",
+          "Strong interest in progressing into a Project Manager role"
+        ]
+      }
+    },
+    {
+      "slug": "director-of-construction-luxury-custom-homes-connecticut",
+      "live": false,
+      "copy": {
+        "title": "Director of Construction",
+        "location": "Fairfield County, CT",
+        "market": "Connecticut",
+        "sector": "Luxury Custom Residential",
+        "position": "Director",
+        "constructionType": "Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-04",
+        "summary": "Lead construction operations across luxury custom homes in Fairfield County, Long Island and the Hamptons for a high-end builder.",
+        "fullDescription": "Paterson has partnered with a luxury custom home builder in Fairfield County, Connecticut. You’ll provide senior leadership across high-end custom homes and complex residential renovations in Connecticut, Long Island and the Hamptons, owning schedule, budget, quality, safety and client communication from pre-construction through turnover.",
+        "description": [
+          "Lead construction operations across multiple high-end custom residential projects, overseeing Project Managers, Superintendents and field teams.",
+          "Review schedules, budgets, scopes, contracts and procurement, and monitor performance against budget, schedule and quality.",
+          "Coordinate architects, engineers, interior designers, landscape architects, owners and subcontractors.",
+          "Oversee subcontractor selection, buyout and performance, and set standards for workmanship, quality control and safety.",
+          "Support estimating, constructability reviews and value engineering, and mentor construction staff."
+        ],
+        "requirements": [
+          "10+ years of construction experience, ideally with significant luxury residential work",
+          "Senior Project Manager, General Superintendent, Director of Construction or similar background",
+          "Strong experience with high-end custom homes and complex residential renovations",
+          "Proven leadership of Project Managers, Superintendents and subcontractors",
+          "Strong financial, scheduling, procurement and contract management skills"
+        ]
+      }
+    },
+    {
+      "slug": "drafter-architectural-millwork-new-jersey",
+      "live": false,
+      "copy": {
+        "title": "Drafter",
+        "location": "New Jersey",
+        "market": "New Jersey",
+        "sector": "Architectural Millwork & Casework",
+        "position": "Drafter",
+        "constructionType": "Interiors / Millwork",
+        "employmentType": "Permanent",
+        "postedAt": "2026-09-28",
+        "summary": "Produce shop and fabrication drawings for high-end architectural millwork for New York City projects, at a New Jersey millwork firm.",
+        "fullDescription": "Paterson has partnered with an architectural millwork firm in New Jersey. You’ll turn architectural designs into accurate shop drawings, fabrication drawings and production details for high-end millwork projects in New York City, working closely with estimating, engineering, production and installation teams. This is a full-time, in-office role. The package is $70,000 to $120,000 base.",
+        "description": [
+          "Produce detailed architectural millwork and casework drawings, including shop drawings, elevations, sections and fabrication details.",
+          "Detail cabinetry, paneling, doors, reception desks, built-ins and specialty millwork from architectural plans and specifications.",
+          "Incorporate field dimensions and site conditions, and revise drawings based on architect, GC and client comments.",
+          "Coordinate with estimating, engineering, production and installation teams so drawings suit fabrication and installation.",
+          "Maintain drawing standards and documentation, and assist with material, hardware and finish schedules."
+        ],
+        "requirements": [
+          "2+ years of drafting experience; able to work without training",
+          "Strong AutoCAD experience",
+          "Architectural millwork, cabinetry, casework or custom woodworking background strongly preferred",
+          "Experience producing shop and fabrication drawings",
+          "Revit or other three-dimensional modeling software is an advantage"
+        ],
+        "salaryMin": 70000,
+        "salaryMax": 120000
+      }
+    },
+    {
+      "slug": "superintendent-commercial-interiors-nyc",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial Interiors",
+        "position": "Superintendent",
+        "constructionType": "Commercial Interiors",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Lead field operations on Manhattan tenant fit-outs and complex commercial renovations for a commercial interiors contractor in New York City.",
+        "fullDescription": "Paterson has partnered with a commercial interiors general contractor in New York City. You’ll take ownership of day-to-day site operations on tenant fit-outs, corporate interiors and complex commercial renovations, covering subcontractor coordination, scheduling, logistics, quality and safety alongside the Project Manager. The package is $130,000 to $160,000 base.",
+        "description": [
+          "Lead day-to-day field operations, coordinating subcontractors and all trades on site.",
+          "Manage site logistics, sequencing, manpower, deliveries and hoisting, and maintain the schedule with the Project Manager.",
+          "Review drawings for field coordination and flag constructability issues before they affect the schedule.",
+          "Coordinate inspections and DOB requirements, run daily site walks and enforce site safety.",
+          "Monitor quality, coordinate architectural and MEP installations, and manage punch list and closeout."
+        ],
+        "requirements": [
+          "5-10+ years of NYC construction experience",
+          "Strong commercial interiors or tenant improvement experience as a GC Superintendent",
+          "Strong architectural and MEP coordination experience",
+          "NYC building and site logistics experience",
+          "OSHA 30 and Procore or Bluebeam experience preferred"
+        ],
+        "salaryMin": 130000,
+        "salaryMax": 160000
+      }
+    },
+    {
+      "slug": "project-manager-real-estate-development-nyc",
+      "live": false,
+      "copy": {
+        "title": "Project Manager",
+        "location": "New York, NY",
+        "market": "NYC",
+        "sector": "Commercial, Residential & Mixed-Use",
+        "position": "Project Manager",
+        "constructionType": "Mixed-Use",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-07",
+        "summary": "Manage ground-up, renovation and conversion projects for a real estate developer and owner in New York City.",
+        "fullDescription": "Paterson has partnered with a real estate developer and owner in New York City. You’ll manage complex construction and development projects across commercial, residential, mixed-use and institutional work, from pre-construction through closeout, working alongside the development, design and finance teams. The package is $120,000 to $150,000 base.",
+        "description": [
+          "Manage ground-up, renovation, repositioning, conversion and mixed-use projects from pre-construction through completion.",
+          "Develop and maintain schedules, budgets and procurement plans, and monitor costs, commitments and forecasts.",
+          "Coordinate architects, engineers, consultants, contractors and field Superintendents.",
+          "Manage RFIs, submittals, change orders and payment applications, and support permitting and inspections.",
+          "Report project status to senior leadership and support commissioning, punch list, turnover and closeout."
+        ],
+        "requirements": [
+          "5+ years of construction project management experience; NYC experience strongly preferred",
+          "Experience with a major GC, construction manager, developer or owner",
+          "Experience across commercial, residential, mixed-use, institutional or large renovation projects",
+          "Strong command of budgets, schedules, procurement, contracts and change orders",
+          "Procore, Primavera P6, Bluebeam or Excel experience preferred"
+        ],
+        "salaryMin": 120000,
+        "salaryMax": 150000
+      }
+    },
+    {
+      "slug": "superintendent-luxury-residential-connecticut",
+      "live": false,
+      "copy": {
+        "title": "Superintendent",
+        "location": "Fairfield County, CT",
+        "market": "Connecticut",
+        "sector": "Luxury Custom Residential",
+        "position": "Superintendent",
+        "constructionType": "Residential",
+        "employmentType": "Permanent",
+        "postedAt": "2026-10-01",
+        "summary": "Run field operations on luxury custom homes and high-end residential renovations for a residential builder in Fairfield County.",
+        "fullDescription": "Paterson has partnered with a luxury residential builder in Fairfield County, Connecticut. You’ll manage day-to-day site activity on high-end custom homes, major renovations and complex new construction, from mobilization through completion, working closely with owners, architects and designers. The package is $150,000 to $160,000 base.",
+        "description": [
+          "Manage daily field operations, coordinating subcontractors, trades, vendors and site personnel.",
+          "Maintain project schedules and construction sequencing, and coordinate architectural, structural and MEP scopes.",
+          "Review drawings, specifications and shop drawings, and identify and resolve field conflicts.",
+          "Manage site logistics, deliveries and inspections, and keep a safe, clean and organized jobsite.",
+          "Monitor workmanship and quality, keep daily reports, and coordinate punch list and closeout."
+        ],
+        "requirements": [
+          "7+ years of residential construction experience as a Superintendent or Senior Superintendent",
+          "Luxury residential or custom home construction experience",
+          "Experience with complex architectural details and premium finishes",
+          "Able to read architectural, structural and MEP drawings",
+          "Strong subcontractor management and communication skills"
+        ],
+        "salaryMin": 150000,
+        "salaryMax": 160000
+      }
     }
   ]
 }

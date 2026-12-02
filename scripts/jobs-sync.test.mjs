@@ -167,3 +167,36 @@ test("identifying-information checks catch names, notes, contacts and web addres
   assert.doesNotMatch(out, /Acme|spott/i);
   assert.equal(toSiteJob(leaky).company, "Confidential");
 });
+
+function spottFile(t, jobs, checked = true) {
+  const f = path.join(t.dir, "spott-" + Math.random().toString(36).slice(2) + ".json");
+  fs.writeFileSync(f, JSON.stringify(checked ? { checkedAt: "2026-12-02", checked: true, jobs } : { checked: false, note: "Spott not reachable" }));
+  return f;
+}
+
+test("Spott: an open/interviewing job keeps its role live after the ad closes; Lost proposes removal", () => {
+  const t = tmp();
+  sync(t, allOpen, ["--approve", EST, "--spott", spottFile(t, [{ id: "sp-1", stage: "Interviewing" }])]);
+  const noAd = JSON.parse(JSON.stringify(allOpen));
+  noAd.indeed.ads = noAd.indeed.ads.filter((a) => a.id !== "ac3349e849af");
+  const still = sync(t, noAd, ["--spott", spottFile(t, [{ id: "sp-1", stage: "Offers" }])]);
+  assert.doesNotMatch(still.out, new RegExp(`REMOVE ${EST}`));
+  assert.equal(role(still.reg, EST).live, true);
+  const lost = sync(t, noAd, ["--spott", spottFile(t, [{ id: "sp-1", stage: "Lost" }])]);
+  assert.match(lost.out, new RegExp(`ASK NELSON: REMOVE ${EST} .*Spott job Lost`));
+  assert.equal(role(lost.reg, EST).live, true); // still needs Nelson's yes
+  const unread = sync(t, noAd, ["--spott", spottFile(t, [], false)]);
+  assert.match(unread.out, /NOT CHECKED: spott/);
+});
+
+test("Spott: a live-stage job with no role is reported, thin ones marked", () => {
+  const t = tmp();
+  const r = sync(t, allOpen, ["--spott", spottFile(t, [
+    { id: "sp-9", name: "Estimator", stage: "open", descLength: 3000 },
+    { id: "sp-8", name: "Superintendent", stage: "Interviewing", descLength: 20 },
+    { id: "sp-7", name: "PM", stage: "closed", descLength: 3000 },
+  ])]);
+  assert.match(r.out, /NEW SPOTT JOB, no role yet: sp-9 "Estimator" \(open\)/);
+  assert.match(r.out, /NEW SPOTT JOB, no role yet: sp-8 "Superintendent" \(Interviewing, description too thin for a page\)/);
+  assert.doesNotMatch(r.out, /sp-7/);
+});

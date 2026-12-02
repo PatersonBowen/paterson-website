@@ -15,7 +15,9 @@
 //
 // Rules:
 //   - an ad on a checked board is open if it is in that board's list, otherwise closed (private file);
-//   - a role SHOULD be on the site while any of its ads is open, and should come off when all are closed;
+//   - a role SHOULD be on the site while any of its ads is open OR its Spott job is open / Interviewing /
+//     Offers (--spott snapshot; Nelson 2 Dec 2026: no ad does not mean the job is not live), and should come
+//     off when every ad is closed and the Spott job is Lost / closed;
 //   - but nothing goes on or comes off without Nelson's yes: the change is printed as "ASK NELSON" and only
 //     applied when its slug is passed with --approve (never on a schedule);
 //   - a role can only be approved onto the site if its copy passes the checks (no client names, no
@@ -49,6 +51,8 @@ function fail(msg) {
   process.exit(1);
 }
 const adKey = (board, id) => `${String(board).toLowerCase()}:${String(id)}`;
+// Spott job stages that count as a live role (Nelson, 2 Dec 2026: "open or people are interviewing etc").
+const LIVE_STAGES = new Set(["open", "Interviewing", "Offers"]);
 
 const reg = loadRegister(registerFile);
 const before = JSON.stringify(reg);
@@ -82,9 +86,33 @@ if (!args.includes("--check")) {
     }
   }
 
+  // Spott job stages (optional --spott <spott-jobs.json>, read-only snapshot from Spott):
+  //   { "checkedAt": "...", "checked": true, "jobs": [ { "id": "...", "name": "...", "stage": "Interviewing", "descLength": 3200 } ] }
+  // A role whose Spott job is open / Interviewing / Offers stays live even with no open ad (Nelson, 2 Dec 2026).
+  const spottFile = opt("--spott");
+  let spott = null;
+  if (spottFile) {
+    try {
+      const s = JSON.parse(fs.readFileSync(spottFile, "utf8"));
+      if (s.checked === true && Array.isArray(s.jobs)) spott = new Map(s.jobs.map((j) => [String(j.id), j]));
+      else lines.push(`NOT CHECKED: spott${s.note ? " (" + s.note + ")" : ""}; Spott-linked roles keep their last state`);
+    } catch (e) {
+      fail(`cannot read ${spottFile}: ${e.message}`);
+    }
+  }
+
   const bySlug = new Map(reg.roles.map((r) => [r.slug, r]));
   const known = new Set();
+  const knownSpott = new Set(priv.roles.map((p) => p.spottJobId).filter(Boolean));
   for (const p of priv.roles) {
+    if (p.spottJobId && spott) {
+      const j = spott.get(String(p.spottJobId));
+      const stage = j ? j.stage : "not found";
+      if (stage !== p.spottStage) {
+        p.spottStage = stage;
+        p.spottStageSeen = today;
+      }
+    }
     for (const ad of p.ads || []) {
       const k = adKey(ad.board, ad.id);
       known.add(k);
@@ -108,11 +136,16 @@ if (!args.includes("--check")) {
       lines.push(`PRIVATE ENTRY WITHOUT WEBSITE TEXT: ${p.slug}`);
       continue;
     }
-    const shouldBeLive = (p.ads || []).some((a) => a.open === true);
+    const adOpen = (p.ads || []).some((a) => a.open === true);
+    const spottLive = LIVE_STAGES.has(String(p.spottStage || ""));
+    const shouldBeLive = adOpen || spottLive;
     if (shouldBeLive === (role.live === true)) continue;
-    const ads = (p.ads || []).map((a) => `${a.board} "${a.title}"`).join(" + ");
+    const why = [
+      ...(p.ads || []).map((a) => `${a.board} ad ${a.open ? "open" : "closed"} "${a.title}"`),
+      ...(p.spottJobId ? [`Spott job ${p.spottStage || "stage unknown"}${p.spottJobName ? ' "' + p.spottJobName + '"' : ""}`] : []),
+    ].join("; ");
     if (!approve.has(p.slug)) {
-      lines.push(`ASK NELSON: ${shouldBeLive ? "POST" : "REMOVE"} ${p.slug} (${shouldBeLive ? "ad open" : "every ad closed"}: ${ads})`);
+      lines.push(`ASK NELSON: ${shouldBeLive ? "POST" : "REMOVE"} ${p.slug} (${why})`);
       continue;
     }
     if (shouldBeLive) {
@@ -134,6 +167,15 @@ if (!args.includes("--check")) {
   for (const slug of approve) if (!priv.roles.some((p) => p.slug === slug)) lines.push(`--approve ${slug}: no such role`);
   for (const [k, ad] of open) {
     if (!known.has(k)) lines.push(`NEW AD, no role yet: ${k} "${ad.title || ""}"${ad.url ? " " + ad.url : ""}`);
+  }
+  if (spott) {
+    for (const j of spott.values()) {
+      // spottSkipped[id] = the description length when it was judged too thin; a changed description is reported again.
+      const skipped = (priv.spottSkipped || {})[j.id];
+      if (!LIVE_STAGES.has(String(j.stage)) || knownSpott.has(String(j.id)) || (skipped !== undefined && skipped === j.descLength)) continue;
+      const thin = typeof j.descLength === "number" && j.descLength < 1400;
+      lines.push(`NEW SPOTT JOB, no role yet: ${j.id} "${j.name || ""}" (${j.stage}${thin ? ", description too thin for a page" : ""})`);
+    }
   }
   priv.lastSync = { at: snap.checkedAt || today, boards: [...checked] };
 }
