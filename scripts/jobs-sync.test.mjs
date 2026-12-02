@@ -36,7 +36,11 @@ function tmp() {
   const reg = path.join(dir, "roles.json");
   const priv = path.join(dir, "private.json");
   const key = path.join(dir, "refs.key");
-  fs.copyFileSync(REAL, reg);
+  // Start from the real website text, but with nothing posted and publish off.
+  const start = JSON.parse(fs.readFileSync(REAL, "utf8"));
+  start.publish = false;
+  for (const r of start.roles) { r.live = false; delete r.postedOn; delete r.removedOn; }
+  fs.writeFileSync(reg, JSON.stringify(start));
   fs.writeFileSync(priv, JSON.stringify(PRIVATE));
   fs.writeFileSync(key, crypto.randomBytes(32).toString("base64"));
   return { dir, reg, priv, key, refs: path.join(dir, "job-refs.js") };
@@ -52,10 +56,8 @@ function sync(t, boards, extra = []) {
 }
 const role = (r, slug) => r.roles.find((x) => x.slug === slug);
 
-test("committed register: publish off, nothing live, nothing internal in it", () => {
+test("committed register: nothing internal in it", () => {
   const reg = loadRegister(REAL);
-  assert.equal(reg.publish, false);
-  assert.deepEqual(siteJobs(reg), []);
   const raw = fs.readFileSync(REAL, "utf8");
   assert.doesNotMatch(raw, /indeed\.com|linkedin\.com|spott|"ads"|"client"/i);
 });

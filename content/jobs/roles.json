@@ -1,10 +1,10 @@
 {
-  "publish": false,
-  "notes": "Website text for real roles only. No client names, ad links or internal IDs here: this repo is public. publish=false keeps the 20 sample roles; roles go on/off only with Nelson’s approval (jobs-sync.mjs --approve).",
+  "publish": true,
+  "notes": "Website text for real roles only. No client names, ad links or internal IDs here: this repo is public. publish=true since 2026-12-02 (Nelson); roles go on/off only with Nelson’s approval (jobs-sync.mjs --approve).",
   "roles": [
     {
       "slug": "commercial-estimator-retail-hospitality-long-island",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Commercial Estimator",
         "location": "Long Island, NY",
@@ -31,11 +31,13 @@
           "Proficient in On-Screen Takeoff and Microsoft Excel",
           "New York resident, within commuting distance of central Long Island"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-estimator-architectural-millwork-new-jersey",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Estimator",
         "location": "New Jersey",
@@ -63,11 +65,13 @@
           "Proficient with Excel and construction estimating software; AutoCAD is an advantage",
           "Detail-oriented and able to work to tight bid deadlines; NYC construction experience preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "superintendent-retail-hospitality-fit-out-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Superintendent",
         "location": "New York, NY",
@@ -95,11 +99,13 @@
           "Strong subcontractor management and scheduling skills",
           "Restaurant kitchen or design-assist MEP experience is a plus"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "assistant-project-manager-commercial-interiors-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Assistant Project Manager",
         "location": "New York, NY",
@@ -127,11 +133,13 @@
           "Working knowledge of Procore, Bluebeam, MS Project or similar",
           "A degree in Construction Management, Engineering or a related field is preferred"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "senior-project-manager-commercial-interiors-nyc",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Senior Project Manager",
         "location": "Manhattan, NY",
@@ -158,11 +166,13 @@
           "Strong command of NYC DOB processes, permitting and inspections",
           "Proven ability to manage budgets, buyout and multiple stakeholders across several projects"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     },
     {
       "slug": "project-manager-luxury-residential-miami",
-      "live": false,
+      "live": true,
       "copy": {
         "title": "Project Manager",
         "location": "Miami, FL",
@@ -190,7 +200,9 @@
           "Proven ability to manage budgets, schedules and high-net-worth private clients",
           "Waterfront construction experience (seawalls, docks, coastal requirements) is a plus"
         ]
-      }
+      },
+      "postedOn": "2026-12-02",
+      "removedOn": null
     }
   ]
 }
