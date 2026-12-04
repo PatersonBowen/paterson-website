@@ -32,6 +32,58 @@
 // never imply Paterson worked on a project unless that is true.
 
 export const ENTRIES = [
+  /* ---------------------------------------------------------- 2026-12-04 */
+  {
+    slug: "behind-the-build-the-shore-club-private-collection",
+    title: "Behind the Build: The Shore Club Private Collection",
+    date: "2026-12-04",
+    market: "Miami",
+    type: "Behind The Build",
+    image: "behind-the-build-the-shore-club-private-collection.jpg",
+    imageAlt: "Behind the Build graphic: Shore Club, Miami Beach. Topped out. Frame complete, envelope and fit-out are next. A rendering of the curved, white-edged 20-storey tower with wavy balconies beside the beach",
+    imageCredit: "Rendering: Witkoff / Robert A.M. Stern Architects.",
+    linkedinUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7534692018267099136",
+    summary:
+      "Witkoff and Monroe Capital confirmed on 1 December that the 20-storey tower at The Shore Club Private Collection in Miami Beach has topped out, with completion set for 2028.",
+    facts: [
+      ["Development", "The Shore Club Private Collection"],
+      ["Milestone", "Topped Out"],
+      ["Location", "1901 Collins Avenue, Miami Beach"],
+    ],
+    intro: [
+      // Confirmed: topping out announced 1 December 2026 by Witkoff and Monroe Capital, 20 storeys, completion in 2028 (The American Developer, Urbanize Miami).
+      // CONFIRM: 175 feet. Urbanize Miami gives it as the project's beach frontage; The American Developer gives it as the building's height. The post says frontage and is followed here.
+      "Twenty storeys, 175 feet of direct Atlantic frontage, and one of the most watched sites on Miami Beach. On 1 December, Witkoff and Monroe Capital confirmed that the tower at The Shore Club Private Collection had topped out. Completion is set for 2028.",
+      // Confirmed: the foundation pour ran more than 15 continuous hours, about 1,100 cubic yards, two pump trucks and 140 concrete trucks (Witkoff and Monroe announcement, via trade press).
+      // CONFIRM: Coastal Construction Company as the contractor is from the post; no source found names the general contractor.
+      "Getting here started underground. Coastal Construction poured the tower's foundation in a single session lasting more than 15 hours: roughly 1,100 cubic yards of concrete, two pump trucks and a convoy of 140 concrete trucks.",
+      // Confirmed: 49 residences across the tower, the landmarked 1939 Art Deco Cromwell House and a Beach House. CONFIRM: the three-acre site and the tower home sizes (about 1,900 to more than 10,000 sq ft)
+      // are from the post; no source gave either. Urbanize Miami describes the residences as two- to six-bedroom layouts.
+      "Above ground, it's really three projects in one. A new tower, the 1939 Art Deco Cromwell House being restored and reimagined as residences, and a single-family Beach House, all on one three-acre beachfront site. Together they deliver 49 private residences, with tower homes from about 1,900 to more than 10,000 sq ft.",
+      // CONFIRM: that this is Robert A.M. Stern Architects' first oceanfront project is from the post; no source found states it.
+      "It is also Robert A.M. Stern Architects' first oceanfront project.",
+      "The hard part is not any single building. It is running new construction beside a historic restoration on the same tight beachfront, with different structures, trades and sequencing competing for the same space. With the frame up, the envelope, MEP and fit-out come next.",
+    ],
+    team: [
+      ["Developers", "The Witkoff Group, Monroe Capital LLC"],
+      ["Architect", "RAMSA | Robert A.M. Stern Architects"],
+      // CONFIRM: Kobi Karp as collaborating architect and Coastal Construction as general contractor are from the post; neither was named in the sources read.
+      ["Collaborating Architect", "Kobi Karp Architecture & Interior Design"],
+      ["General Contractor", "Coastal Construction Company"],
+      ["Hospitality Partner", "Auberge Collection"],
+    ],
+    hiringHeading: "For Those Who Build",
+    hiringView: [
+      "That kind of coordination depends on superintendents, project managers and MEP leaders who have run new-build and restoration work side by side.",
+      "If that's you, we'd like to hear from you.",
+    ],
+    sources: [
+      { name: "The American Developer: Shore Club Tops Out 20 Stories in Miami Beach, $120M Penthouse (December 2026)", url: "https://theamericandeveloper.com/news/shore-club-private-collection-tops-out-20-story-miami-beach-120m-penthouse/" },
+      { name: "Urbanize Miami: Construction tops out on 20-story Shore Club Private Collection tower in Miami Beach (December 2026)", url: "https://miami.urbanize.city/post/construction-tops-out-20-story-shore-club-private-collection-tower-miami-beach" },
+      { name: "Traded: Witkoff, Monroe Complete Foundation Pour at Shore Club Private Collection on Miami Beach", url: "https://traded.co/blog/witkoff-monroe-complete-foundation-pour-at-shore-club-private-collection-on-miami-beach/" },
+    ],
+  },
+
   /* ---------------------------------------------------------- 2026-12-01 */
   {
     slug: "behind-the-build-242-east-71st-street",
