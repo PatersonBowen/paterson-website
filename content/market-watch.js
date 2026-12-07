@@ -32,6 +32,46 @@
 // never imply Paterson worked on a project unless that is true.
 
 export const ENTRIES = [
+  /* ---------------------------------------------------------- 2026-12-07 */
+  {
+    slug: "open-question-one-tower-five-buildings",
+    title: "Open Question: One Tower, Five Buildings?",
+    date: "2026-12-07",
+    market: "New York",
+    type: "Open Question",
+    image: "open-question-one-tower-five-buildings.jpg",
+    imageAlt: "Open Question graphic: one tower, five buildings? A diagram of a tower divided into five sections of 99 units each. A 30-story tower in Downtown Brooklyn with 495 apartments has filed as five 99-unit buildings. Smart planning, or gaming the system?",
+    linkedinUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7535712009007562752",
+    summary:
+      "An NY1 investigation found New York City developers dividing large apartment projects into buildings of fewer than 100 units, below the point where 485-x requires a construction wage floor.",
+    stats: [
+      { value: "39", label: "other developments NY1 identified that appear to exceed 100 apartments but are recorded as clusters of smaller buildings.", source: "NY1 investigation, December 2026" },
+      { value: "455", label: "more affordable apartments NY1 estimates those developments would have provided if treated as larger projects.", source: "NY1 analysis" },
+      { value: "$42.03", label: "minimum hourly construction wage for 485-x projects of 100 or more units from 1 July 2026.", source: "New York City Comptroller" },
+    ],
+    intro: [
+      // All figures checked on 7 Dec 2026: NY1 (3 Dec 2026, read directly), the NYC Comptroller's 485-x wage table, and trade press for the benefit term.
+      // The 40-year term applies to projects of 150 units or more (35 years below that), so "up to 40 years" holds. Higher wage floors apply to 150+ unit sites in Zones A and B.
+      "An NY1 investigation this week found New York City developers are dividing large apartment projects into separate buildings of fewer than 100 units.",
+      "The reason is Affordable Neighborhoods for New Yorkers, the state tax incentive known as 485-x, which offers up to 40 years of tax benefits for qualifying rental construction.",
+      "The distinction matters. At 100 apartments or more, projects must provide 25% affordable housing and meet construction wage requirements, with a standard minimum of $42.03 an hour. Projects with fewer than 100 apartments must provide 20% affordable housing, but are exempt from the construction wage requirement.",
+      "One example reported by NY1 is a 30-story rental development in Downtown Brooklyn with 495 apartments. It is marketed as one residential development, but Department of Buildings records list it as five separate 99-unit buildings, each with its own address, walls, entrances and elevator banks.",
+      "NY1 identified 39 other developments across the five boroughs that appear to exceed 100 apartments but are recorded as clusters of smaller buildings.",
+      "Its analysis also found that only four projects with more than 99 units have been identified under the programme since 2024. Had the 39 developments been treated as larger projects, NY1 estimates they would have provided another 455 affordable apartments.",
+      "Both sides have made their positions clear. The Building and Construction Trades Council called the approach a scheme, while a lawyer representing dozens of developers argued that the construction wage requirements are an overreach.",
+    ],
+    hiringHeading: "The Open Question",
+    hiringView: [
+      "There is a legitimate argument on both sides. Construction costs and labour requirements have a direct impact on project viability, but a tax incentive designed to encourage affordable housing should also be judged on the housing it actually delivers.",
+      "If developers are consistently structuring projects around a 99-unit threshold, is that smart planning within the rules, or evidence that the programme is incentivising the wrong outcomes?",
+    ],
+    sources: [
+      { name: "NY1: How developers use a loophole in the state's tax program (December 2026)", url: "https://ny1.com/nyc/all-boroughs/news/2026/12/03/99-apartments-vs-100-the-difference-1-apartment-makes-in-constructing-new-residential-buildings" },
+      { name: "New York City Comptroller: 485-x construction wage rates", url: "https://comptroller.nyc.gov/services/for-the-public/workers-rights/485-x/" },
+      { name: "Commercial Observer: Wage Rules Under New York's 485x Incentive Could Delay Development (November 2024)", url: "https://commercialobserver.com/2024/11/485x-new-york-city/" },
+    ],
+  },
+
   /* ---------------------------------------------------------- 2026-12-04 */
   {
     slug: "behind-the-build-the-shore-club-private-collection",
