@@ -32,6 +32,52 @@
 // never imply Paterson worked on a project unless that is true.
 
 export const ENTRIES = [
+  /* ---------------------------------------------------------- 2026-12-09 */
+  {
+    slug: "behind-the-build-the-rolex-building-665-fifth-avenue",
+    title: "Behind the Build: The Rolex Building, 665 Fifth Avenue",
+    date: "2026-12-09",
+    market: "New York",
+    type: "Behind The Build",
+    image: "behind-the-build-the-rolex-building-665-fifth-avenue.jpg",
+    imageAlt: "Behind the Build graphic: 665 Fifth Avenue. Rolex built its own tower. Thirty storeys by David Chipperfield, with a four-floor flagship at the base. Rolex's new US headquarters. A night rendering of the pleated glass tower with its lit base",
+    imageCredit: "Rendering: Rolex.",
+    linkedinUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7536462060432388096",
+    summary:
+      "Rolex's new 30-storey tower by David Chipperfield Architects at 665 Fifth Avenue has been lit up for the holidays ahead of opening, with a four-floor flagship at its base.",
+    facts: [
+      ["Development", "The Rolex Building"],
+      ["Location", "665 Fifth Avenue, Midtown Manhattan"],
+      ["Scale", "30 storeys"],
+    ],
+    intro: [
+      // Confirmed (CityRealty, 23 Nov 2026): the 30-storey tower by David Chipperfield Architects switched on its holiday LED lighting; built by Pavarini McGovern for Rolex Realty Company; AAI Architects is architect of record.
+      "At 53rd Street, Rolex's new tower by David Chipperfield Architects is lit up for the holidays ahead of opening.",
+      // Confirmed: it replaces the building Rolex had occupied there since the 1970s; a Rolex retail flagship fills the first four floors, with offices above for Rolex and outside tenants; a restaurant and event space (top two floors, per a 2025 report).
+      // CONFIRM: the 43,000 sq ft flagship size was not found in any source; CityRealty and Traded describe the old building as 12 storeys, where the post says low-rise. The post's sentence about Rolex using half the building was garbled
+      // ("being utilised by Rolex will and rest leased") and is cleaned up here; that Rolex will occupy about half and lease the rest is reported (Coronet).
+      "It replaces the low-rise building Rolex had occupied since the 1970s. A 43,000 sq ft flagship will fill the first four floors, with offices above and a dining and event space at the top. Rolex will use half of the building, with the rest leased.",
+      "For the team delivering it, this was not a typical retail fit-out. It was a ground-up tower on one of the most valuable corners in the world, for a client that will judge every detail of the finish, beside a Fifth Avenue sidewalk that never empties.",
+    ],
+    team: [
+      ["Client", "Rolex"],
+      ["Design Architect", "David Chipperfield Architects"],
+      // CONFIRM: Gardiner & Theobald as project manager is from the post; no source found names the project manager.
+      ["Project Management", "Gardiner & Theobald LLC"],
+      ["General Contractor", "Pavarini McGovern"],
+    ],
+    hiringHeading: "For Those Who Build",
+    hiringView: [
+      "That takes project managers and superintendents who are at home in both worlds: high-rise construction and luxury retail standards.",
+      "If that is the work you do, we'd like to hear from you.",
+    ],
+    sources: [
+      { name: "CityRealty: Fifth Avenue's new Rolex Building switches on for the holidays (November 2026)", url: "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/fifth-avenue039s-new-rolex-building-switches-holidays/75506" },
+      { name: "New York YIMBY: The Rolex Building Nears Completion at 665 Fifth Avenue in Midtown, Manhattan (May 2026)", url: "https://newyorkyimby.com/2026/05/the-rolex-building-nears-completion-at-665-fifth-avenue-in-midtown-manhattan.html" },
+      { name: "6sqft: Rolex to open 30-story David Chipperfield-designed office tower on Fifth Avenue this fall", url: "https://www.6sqft.com/rolex-to-open-30-story-david-chipperfield-designed-office-tower-on-fifth-avenue-this-fall/" },
+    ],
+  },
+
   /* ---------------------------------------------------------- 2026-12-07 */
   {
     slug: "open-question-one-tower-five-buildings",
